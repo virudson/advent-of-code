@@ -1,3 +1,4 @@
 .idea/
+# prevent test allow input file
 */**/*.txt
 !*/**/input.txt
