@@ -1,4 +1,4 @@
 .idea/
-# prevent test allow input file
-*/**/*.txt
-!*/**/input.txt
+# prevent text file but allowed input file
+*/day*/*.txt
+!*/day*/input.txt
